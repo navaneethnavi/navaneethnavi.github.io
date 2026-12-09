@@ -46,8 +46,22 @@ h1, h2, h3 { font-family: var(--font-head); letter-spacing: -0.01em; }
 .brand .cursor { color: var(--accent-2); }
 .site-nav .nav-link { color: var(--text) !important; font-size: 0.95rem; padding: 0.4rem 0.8rem !important; }
 .site-nav .nav-link:hover { color: var(--accent) !important; }
-.navbar-toggler { border-color: var(--line); }
-.navbar-toggler-icon { filter: invert(1); }
+.navbar-toggler { border-color: var(--line); padding: 0.45rem 0.6rem; }
+/* Hamburger drawn in CSS: the Bootstrap SVG icon does not render here. */
+.navbar-toggler-icon {
+  display: block; position: relative;
+  width: 24px; height: 2px;
+  background-image: none !important;
+  background-color: var(--text);
+  border-radius: 2px;
+}
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+  content: ''; position: absolute; left: 0;
+  width: 24px; height: 2px; background: var(--text); border-radius: 2px;
+}
+.navbar-toggler-icon::before { top: -7px; }
+.navbar-toggler-icon::after { top: 7px; }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -64,6 +78,12 @@ h1, h2, h3 { font-family: var(--font-head); letter-spacing: -0.01em; }
     linear-gradient(180deg, rgba(10,14,23,0.55) 0%, rgba(10,14,23,0.95) 85%),
     url('../img/hero-area.jpg') center / cover no-repeat;
   opacity: 0.35;
+}
+.hero-bg::before {
+  content: ''; position: absolute; width: 60vw; height: 60vw; max-width: 720px; max-height: 720px;
+  right: -15vw; top: -10vw; border-radius: 50%;
+  background: radial-gradient(circle, rgba(61,220,151,0.22) 0%, transparent 65%);
+  filter: blur(10px);
 }
 .hero-bg::after {
   content: ''; position: absolute; inset: 0;
@@ -166,6 +186,13 @@ h1, h2, h3 { font-family: var(--font-head); letter-spacing: -0.01em; }
 }
 .card-skill:hover { transform: translateY(-4px); border-color: var(--accent); }
 .card-skill h3 { font-size: 1.05rem; color: var(--accent); margin-bottom: 0.6rem; }
+.card-skill .skill-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 42px; height: 42px; margin-bottom: 0.9rem;
+  border-radius: 10px; border: 1px solid var(--line);
+  background: rgba(61,220,151,0.08); color: var(--accent); font-size: 1.1rem;
+}
+.card-skill:hover .skill-icon { border-color: var(--accent); }
 .card-skill p { color: var(--muted); margin: 0; font-size: 0.95rem; }
 
 /* ---------- Achievements ---------- */
