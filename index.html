@@ -11,7 +11,10 @@
 
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
-  <link rel="stylesheet" href="assets/css/site.css?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=4">
 </head>
 <body>
 
@@ -42,10 +45,18 @@
 <!-- HERO -->
 <header id="top" class="hero">
   <div class="container">
-    <p class="eyebrow">Coventry, UK &middot; Open to UK-wide and remote roles</p>
+    <p class="eyebrow">Coventry, UK, and open to UK-wide and remote roles</p>
     <h1 class="hero-name">Navaneeth Krishnan Karimbil</h1>
-    <p class="hero-role">Cybersecurity Consultant: detection engineering, security architecture and Microsoft Sentinel</p>
-    <p class="hero-proof">8+ years in security. Led a team of 12 through 215 and 216 penetration tests in two consecutive years. 38+ internal TCS awards.</p>
+    <p class="hero-role">
+      <span id="typed" data-words="Cybersecurity Consultant|Detection Engineering|Security Architecture|Microsoft Sentinel">Cybersecurity Consultant</span><span class="cursor" aria-hidden="true">_</span>
+    </p>
+    <noscript><p class="hero-role">Cybersecurity Consultant, Detection Engineering, Security Architecture, Microsoft Sentinel</p></noscript>
+    <ul class="stats">
+      <li><strong><span data-count="8">8</span>+</strong><span>years in security</span></li>
+      <li><strong><span data-count="12">12</span></strong><span>people led in one pentest team</span></li>
+      <li><strong><span data-count="38">38</span>+</strong><span>internal TCS awards</span></li>
+    </ul>
+    <p class="hero-proof">Led a team of 12 through 215 and 216 penetration tests in two consecutive years.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="https://linkedin.com/in/navaneeth-krishnan-karimbil" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-outline" href="mailto:navaneethnavi@gmail.com">Email</a>
@@ -57,10 +68,22 @@
 <section id="about" class="section">
   <div class="container">
     <h2 class="section-title">About</h2>
-    <div class="row">
-      <div class="col-lg-8">
+    <div class="row align-items-start">
+      <div class="col-lg-7">
         <p class="lead-text">Cybersecurity Consultant with 8+ years of experience across detection engineering, penetration testing, vulnerability management and security architecture, supporting UK Critical National Infrastructure and large retail organisations.</p>
         <p>I design and tune Microsoft Sentinel detections in KQL, build security automation, and have led technical teams of up to 12. I explain technical risk clearly to engineers and senior stakeholders.</p>
+      </div>
+      <div class="col-lg-5 mt-4 mt-lg-0">
+        <div class="terminal" role="img" aria-label="Summary of Navaneeth Krishnan Karimbil in a terminal window">
+          <div class="term-bar"><span></span><span></span><span></span></div>
+<pre>$ whoami
+name:      Navaneeth Krishnan Karimbil
+role:      Cybersecurity Consultant
+focus:     Detection engineering · Pentesting · Security architecture
+platform:  Microsoft Sentinel · KQL · Defender XDR
+sector:    UK Critical National Infrastructure, large retail
+location:  Coventry, UK (UK-wide and remote)</pre>
+        </div>
       </div>
     </div>
   </div>
@@ -73,7 +96,7 @@
     <div class="row">
       <div class="col-md-6">
         <h3 class="sub-title">Certifications</h3>
-        <ul class="plain">
+        <ul class="tags">
           <li>CEH v10</li>
           <li>ECSA</li>
           <li>CAP (The SecOps Group)</li>
@@ -85,7 +108,7 @@
           <li>TCS Leadership ASCENT</li>
         </ul>
         <h3 class="sub-title">In progress</h3>
-        <ul class="plain">
+        <ul class="tags tags-open">
           <li>CISM</li>
           <li>Microsoft SC-100, SC-200 and AZ-500 (coursework complete, exams not yet taken)</li>
         </ul>
@@ -116,42 +139,45 @@
   <div class="container">
     <h2 class="section-title">Experience</h2>
     <p class="muted">All roles at Tata Consultancy Services (TCS).</p>
+    <div class="timeline">
 
-    <div class="job">
-      <h3>Sentinel Detection Engineering</h3>
-      <ul>
-        <li>Led the design and enhancement of Microsoft Sentinel detections for a UK Critical National Infrastructure organisation.</li>
-        <li>Wrote and tuned KQL rules to cut false positives, and mapped detections to MITRE ATT&amp;CK.</li>
-        <li>Integrated Defender XDR, Entra ID, Tenable and Zscaler.</li>
-        <li>Built Playbooks and Logic Apps automation that reduced manual SOC effort.</li>
-      </ul>
-    </div>
+      <article class="job reveal">
+        <h3>Sentinel Detection Engineering</h3>
+        <ul>
+          <li>Led the design and enhancement of Microsoft Sentinel detections for a UK Critical National Infrastructure organisation.</li>
+          <li>Wrote and tuned KQL rules to cut false positives, and mapped detections to MITRE ATT&amp;CK.</li>
+          <li>Integrated Defender XDR, Entra ID, Tenable and Zscaler.</li>
+          <li>Built Playbooks and Logic Apps automation that reduced manual SOC effort.</li>
+        </ul>
+      </article>
 
-    <div class="job">
-      <h3>Penetration Testing Leadership</h3>
-      <ul>
-        <li>Led a team of 12 that completed 215 and 216 pentests in two consecutive years, and a team of 4 across about 50 assessments.</li>
-        <li>Personally reviewed every report before client delivery.</li>
-        <li>Earlier ran Nessus scanning across about 12,000 servers, automated with Python.</li>
-      </ul>
-    </div>
+      <article class="job reveal">
+        <h3>Penetration Testing Leadership</h3>
+        <ul>
+          <li>Led a team of 12 that completed 215 and 216 pentests in two consecutive years, and a team of 4 across about 50 assessments.</li>
+          <li>Personally reviewed every report before client delivery.</li>
+          <li>Earlier ran Nessus scanning across about 12,000 servers, automated with Python.</li>
+        </ul>
+      </article>
 
-    <div class="job">
-      <h3>Compliance and Assurance</h3>
-      <ul>
-        <li>Annual PCI DSS pentesting across 40+ in-scope servers, with CIS benchmark commentary.</li>
-        <li>Worked with NCSC CAF (eCAF) and NIST requirements.</li>
-        <li>Tested the migration of SAP CPI authentication from Basic Auth to OAuth, and worked on MFA and SSO implementation.</li>
-      </ul>
-    </div>
+      <article class="job reveal">
+        <h3>Compliance and Assurance</h3>
+        <ul>
+          <li>Annual PCI DSS pentesting across 40+ in-scope servers, with CIS benchmark commentary.</li>
+          <li>Worked with NCSC CAF (eCAF) and NIST requirements.</li>
+          <li>Tested the migration of SAP CPI authentication from Basic Auth to OAuth, and worked on MFA and SSO implementation.</li>
+        </ul>
+      </article>
 
-    <div class="job">
-      <h3>Stakeholder Delivery and Training</h3>
-      <ul>
-        <li>Built an integrated dashboard linking incidents, service requests and change requests for daily operations, reporting and escalation.</li>
-        <li>Contributed to a Zero Trust Architecture RFP.</li>
-        <li>Trained associates in pentesting, vulnerability management and security awareness.</li>
-      </ul>
+      <article class="job reveal">
+        <h3>Stakeholder Delivery and Training</h3>
+        <ul>
+          <li>Built an integrated dashboard linking incidents, service requests and change requests for daily operations, reporting and escalation.</li>
+          <li>Contributed to a Zero Trust Architecture RFP.</li>
+          <li>Trained associates in pentesting, vulnerability management and security awareness.</li>
+        </ul>
+      </article>
+
     </div>
   </div>
 </section>
@@ -160,20 +186,38 @@
 <section id="skills" class="section section-rule">
   <div class="container">
     <h2 class="section-title">Skills</h2>
-    <dl class="skills">
-      <dt>SIEM and detection</dt>
-      <dd>Microsoft Sentinel, KQL, MITRE ATT&amp;CK, Azure Logic Apps, Playbooks, Defender XDR</dd>
-      <dt>Offensive security</dt>
-      <dd>Web, mobile, thick-client and infrastructure pentesting; Burp Suite, OWASP ZAP, Nmap, Kali</dd>
-      <dt>Vulnerability management</dt>
-      <dd>Nessus, Tenable, Qualys</dd>
-      <dt>Identity and access</dt>
-      <dd>Entra ID, MFA, SSO, OAuth, Conditional Access</dd>
-      <dt>Frameworks</dt>
-      <dd>NCSC CAF (eCAF), NIST, CIS Benchmarks, PCI DSS</dd>
-      <dt>Automation and leadership</dt>
-      <dd>Python, PowerShell; team leadership, mentoring, report quality review, stakeholder communication</dd>
-    </dl>
+    <div class="row">
+      <div class="col-md-6 col-lg-4 reveal"><div class="card-skill">
+        <span class="skill-icon"><i class="fa fa-eye"></i></span>
+        <h3>SIEM and detection</h3>
+        <p>Microsoft Sentinel, KQL, MITRE ATT&amp;CK, Azure Logic Apps, Playbooks, Defender XDR</p>
+      </div></div>
+      <div class="col-md-6 col-lg-4 reveal"><div class="card-skill">
+        <span class="skill-icon"><i class="fa fa-bug"></i></span>
+        <h3>Offensive security</h3>
+        <p>Web, mobile, thick-client and infrastructure pentesting; Burp Suite, OWASP ZAP, Nmap, Kali</p>
+      </div></div>
+      <div class="col-md-6 col-lg-4 reveal"><div class="card-skill">
+        <span class="skill-icon"><i class="fa fa-search"></i></span>
+        <h3>Vulnerability management</h3>
+        <p>Nessus, Tenable, Qualys</p>
+      </div></div>
+      <div class="col-md-6 col-lg-4 reveal"><div class="card-skill">
+        <span class="skill-icon"><i class="fa fa-key"></i></span>
+        <h3>Identity and access</h3>
+        <p>Entra ID, MFA, SSO, OAuth, Conditional Access</p>
+      </div></div>
+      <div class="col-md-6 col-lg-4 reveal"><div class="card-skill">
+        <span class="skill-icon"><i class="fa fa-certificate"></i></span>
+        <h3>Frameworks</h3>
+        <p>NCSC CAF (eCAF), NIST, CIS Benchmarks, PCI DSS</p>
+      </div></div>
+      <div class="col-md-6 col-lg-4 reveal"><div class="card-skill">
+        <span class="skill-icon"><i class="fa fa-code"></i></span>
+        <h3>Automation and leadership</h3>
+        <p>Python, PowerShell; team leadership, mentoring, report quality review, stakeholder communication</p>
+      </div></div>
+    </div>
   </div>
 </section>
 
@@ -224,6 +268,6 @@
 <script src="assets/js/jquery-min.js"></script>
 <script src="assets/js/popper.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
-<script src="assets/js/site.js?v=3"></script>
+<script src="assets/js/site.js?v=4"></script>
 </body>
 </html>
